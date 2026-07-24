@@ -1,4 +1,4 @@
-Sai Bharath Alam
+Sai Bharath Alam - Competitive Programmer
 Goal: Improve my software engineering and Git skills.
 Favorite Language: C++
 College: IIT Patna
